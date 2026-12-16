@@ -402,7 +402,7 @@ OVERALL_PCT_COLS: dict[str, int] = {
     'pp':            81,   # CC  "Partnership"
     '__no_coupon__': 82,   # CD  "No Coupon"
     'influencer':    83,   # CE  "Influencer/MKTNG"
-    '__sale_offer__': 84,  # CF  "Sale Offer" = buy4+buy5+buy6 combined
+    '__sale_offer__': 84,  # CF  "Sale Offer" = buy3+buy4+buy5+buy6 combined
     'others':        85,   # CG  "Others"
     'special4':      86,   # CH  "Special4"
     'special5':      87,   # CI  "Special5"
@@ -543,8 +543,8 @@ def update_overall_pct_cols(sh, aggregated: dict) -> None:
                 combined = floored.get("__excluded__", 0) + floored.get("__no_coupon__", 0)
                 pct_str = f"{combined / 10:.1f}%"
             elif key == "__sale_offer__":
-                # CE = buy4 + buy5 + buy6 combined
-                combined = floored.get("buy4", 0) + floored.get("buy5", 0) + floored.get("buy6", 0)
+                # CF = buy3 + buy4 + buy5 + buy6 combined
+                combined = floored.get("buy3", 0) + floored.get("buy4", 0) + floored.get("buy5", 0) + floored.get("buy6", 0)
                 pct_str = f"{combined / 10:.1f}%"
             else:
                 pct_str = f"{floored.get(key, 0) / 10:.1f}%"
