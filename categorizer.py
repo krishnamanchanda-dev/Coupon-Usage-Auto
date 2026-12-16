@@ -17,6 +17,7 @@ NAMED_COUPONS: dict[str, str] = {
     "save30":       "SAVE30",
     "save25":       "SAVE25",
     "save35":       "SAVE35",
+    "save20":       "SAVE20",
     "stealdeal":    "STEALDEAL",
     "buy3":         "BUY3",
     "buy3at699":    "BUY3@699",
@@ -126,7 +127,7 @@ BUCKET_DISPLAY = {"pp": "PP", "influencer": "INFLUENCER/MKTNG", "others": "OTHER
 
 # Sorted named coupons in a logical order (matches Copy of Overall flow)
 NAMED_ORDER = [
-    "save30", "save25", "save35", "stealdeal",
+    "save30", "save25", "save35", "save20", "stealdeal",
     "buy3", "buy3at699", "buy4", "buy5", "buy6", "buy10",
     "b3p2", "b2g2",
     "modern20", "gpay", "fullcb",
